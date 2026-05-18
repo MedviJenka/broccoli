@@ -1,0 +1,58 @@
+.wrap {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, #0d1625 0%, #060a14 70%);
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  display: block;
+}
+
+.svg:active {
+  cursor: grabbing;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  color: var(--muted);
+  pointer-events: none;
+  backdrop-filter: blur(6px);
+  font-family: var(--font-mono);
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 15;
+  pointer-events: none;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+  max-width: 220px;
+}
+
+.tooltipTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.tooltipMeta {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.4;
+}

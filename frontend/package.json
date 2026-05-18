@@ -1,0 +1,31 @@
+{
+  "name": "broccoli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "tsx scripts/scan.ts",
+    "graphify:merge": "tsx scripts/merge-graphify.ts",
+    "dev": "npm run scan && vite",
+    "api": "cd ../.. && uv run uvicorn ops.memory.memory_service:app --host 0.0.0.0 --port 9090 --reload",
+    "build": "npm run scan && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "fuse.js": "^7.0.0",
+    "marked": "^14.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-force-graph-2d": "^1.29.1"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
