@@ -1,13 +1,13 @@
 {
   "nodes": [
     {
-      "id": "desktop-hub",
-      "label": "Desktop",
+      "id": "memory-cluster-hub",
+      "label": "memory_cluster",
       "group": "root",
       "size": 28,
       "kind": "agent-def",
       "isRoot": true,
-      "bodyMarkdown": "Root node for **Desktop** — scanned from `C:\\Users\\medvi\\OneDrive\\Desktop`",
+      "bodyMarkdown": "Root node for **memory_cluster** — scanned from `C:\\Users\\medvi\\OneDrive\\Desktop\\memory_cluster`",
       "filePath": "",
       "frontmatter": {},
       "neighborCount": 568
@@ -208129,7 +208129,7 @@
   ],
   "links": [
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-accessibility-agent--root",
       "type": "main"
     },
@@ -208169,7 +208169,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-async-risk-agent--root",
       "type": "main"
     },
@@ -208204,7 +208204,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-change-analyzer--root",
       "type": "main"
     },
@@ -208249,7 +208249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-coder--root",
       "type": "main"
     },
@@ -208289,7 +208289,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-git--root",
       "type": "main"
     },
@@ -208384,7 +208384,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-playwright-test-generator--root",
       "type": "main"
     },
@@ -208414,7 +208414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-pytest-runner--root",
       "type": "main"
     },
@@ -208459,7 +208459,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-qa-regression-synthesizer--root",
       "type": "main"
     },
@@ -208519,7 +208519,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-qa-report-agent--root",
       "type": "main"
     },
@@ -208549,7 +208549,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-qa-risk-synthesizer--root",
       "type": "main"
     },
@@ -208579,7 +208579,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-qa-risk--root",
       "type": "main"
     },
@@ -208609,7 +208609,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-qa-test-auditor--root",
       "type": "main"
     },
@@ -208654,7 +208654,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-react-pattern-agent--root",
       "type": "main"
     },
@@ -208694,7 +208694,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-react-ui-flow-analyzer--root",
       "type": "main"
     },
@@ -208734,7 +208734,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-resolver--root",
       "type": "main"
     },
@@ -208779,7 +208779,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-reviewer--root",
       "type": "main"
     },
@@ -208839,7 +208839,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-scrutinizer--root",
       "type": "main"
     },
@@ -208874,7 +208874,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-security-agent--root",
       "type": "main"
     },
@@ -208914,7 +208914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-shepherd--root",
       "type": "main"
     },
@@ -208954,7 +208954,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-simplifier--root",
       "type": "main"
     },
@@ -208969,7 +208969,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-skimmer--root",
       "type": "main"
     },
@@ -209014,7 +209014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-synthesizer--root",
       "type": "main"
     },
@@ -209079,7 +209079,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-test-coverage-agent--root",
       "type": "main"
     },
@@ -209119,7 +209119,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-ui-regression-agent--root",
       "type": "main"
     },
@@ -209154,7 +209154,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-devflow-validator--root",
       "type": "main"
     },
@@ -209194,7 +209194,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "agents-git-agent--root",
       "type": "main"
     },
@@ -209259,7 +209259,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-ambient--root",
       "type": "main"
     },
@@ -209294,7 +209294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-code-review--root",
       "type": "main"
     },
@@ -209319,7 +209319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-debug--root",
       "type": "main"
     },
@@ -209359,7 +209359,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-implement--root",
       "type": "main"
     },
@@ -209394,7 +209394,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-qa-regression-guard--root",
       "type": "main"
     },
@@ -209454,7 +209454,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-qa-risk--root",
       "type": "main"
     },
@@ -209474,7 +209474,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-resolve--root",
       "type": "main"
     },
@@ -209539,7 +209539,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-self-review--root",
       "type": "main"
     },
@@ -209574,7 +209574,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-specify--root",
       "type": "main"
     },
@@ -209614,7 +209614,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-devflow-test-audit--root",
       "type": "main"
     },
@@ -209634,7 +209634,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "commands-git--root",
       "type": "main"
     },
@@ -209659,7 +209659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-agent-teams-skill--root",
       "type": "main"
     },
@@ -209694,7 +209694,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-ambient-router-skill--root",
       "type": "main"
     },
@@ -209734,7 +209734,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-architecture-patterns-skill--root",
       "type": "main"
     },
@@ -209764,7 +209764,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-autoplan-skill--root",
       "type": "main"
     },
@@ -209984,7 +209984,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-benchmark-skill--root",
       "type": "main"
     },
@@ -210069,7 +210069,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-benchmark-models-skill--root",
       "type": "main"
     },
@@ -210169,7 +210169,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-browse-skill--root",
       "type": "main"
     },
@@ -210264,7 +210264,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-canary-skill--root",
       "type": "main"
     },
@@ -210394,7 +210394,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-careful-skill--root",
       "type": "main"
     },
@@ -210414,7 +210414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-codex-skill--root",
       "type": "main"
     },
@@ -210594,7 +210594,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-complexity-patterns-skill--root",
       "type": "main"
     },
@@ -210624,7 +210624,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-connect-chrome-skill--root",
       "type": "main"
     },
@@ -210774,7 +210774,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-consistency-patterns-skill--root",
       "type": "main"
     },
@@ -210804,7 +210804,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-context-restore-skill--root",
       "type": "main"
     },
@@ -210924,7 +210924,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-context-save-skill--root",
       "type": "main"
     },
@@ -211049,7 +211049,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-core-patterns-skill--root",
       "type": "main"
     },
@@ -211129,7 +211129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-cso-skill--root",
       "type": "main"
     },
@@ -211284,7 +211284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-database-patterns-skill--root",
       "type": "main"
     },
@@ -211314,7 +211314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-dependencies-patterns-skill--root",
       "type": "main"
     },
@@ -211349,7 +211349,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-design-consultation-skill--root",
       "type": "main"
     },
@@ -211569,7 +211569,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-design-html-skill--root",
       "type": "main"
     },
@@ -211729,7 +211729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-design-review-skill--root",
       "type": "main"
     },
@@ -211964,7 +211964,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-design-shotgun-skill--root",
       "type": "main"
     },
@@ -212114,7 +212114,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-devex-review-skill--root",
       "type": "main"
     },
@@ -212359,7 +212359,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-docs-framework-skill--root",
       "type": "main"
     },
@@ -212404,7 +212404,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-document-release-skill--root",
       "type": "main"
     },
@@ -212559,7 +212559,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-documentation-patterns-skill--root",
       "type": "main"
     },
@@ -212589,7 +212589,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-freeze-skill--root",
       "type": "main"
     },
@@ -212609,7 +212609,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-git-safety-skill--root",
       "type": "main"
     },
@@ -212659,7 +212659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-git-workflow-skill--root",
       "type": "main"
     },
@@ -212709,7 +212709,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-github-patterns-skill--root",
       "type": "main"
     },
@@ -212749,7 +212749,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-graphify-skill--root",
       "type": "main"
     },
@@ -212824,7 +212824,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-skill--root",
       "type": "main"
     },
@@ -212919,7 +212919,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -213139,7 +213139,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -213224,7 +213224,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -213324,7 +213324,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -213419,7 +213419,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -213549,7 +213549,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -213569,7 +213569,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -213729,7 +213729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -213849,7 +213849,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -213974,7 +213974,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -214129,7 +214129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -214344,7 +214344,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -214504,7 +214504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -214734,7 +214734,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -214884,7 +214884,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -215129,7 +215129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -215284,7 +215284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -215304,7 +215304,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -215319,7 +215319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -215464,7 +215464,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -215614,7 +215614,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -215824,7 +215824,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -215969,7 +215969,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -216109,7 +216109,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -216199,7 +216199,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -216529,7 +216529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -216679,7 +216679,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -216844,7 +216844,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -217099,7 +217099,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -217324,7 +217324,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -217559,7 +217559,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -217789,7 +217789,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -217934,7 +217934,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -218144,7 +218144,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -218314,7 +218314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -218479,7 +218479,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -218689,7 +218689,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -218844,7 +218844,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -218929,7 +218929,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -219049,7 +219049,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -219224,7 +219224,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -219579,7 +219579,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -219769,7 +219769,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -219779,7 +219779,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-agents-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -219794,7 +219794,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-skill--root",
       "type": "main"
     },
@@ -219889,7 +219889,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -220109,7 +220109,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -220194,7 +220194,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -220294,7 +220294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -220389,7 +220389,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -220519,7 +220519,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -220539,7 +220539,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -220699,7 +220699,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -220819,7 +220819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -220944,7 +220944,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -221099,7 +221099,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -221319,7 +221319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -221479,7 +221479,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -221714,7 +221714,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -221864,7 +221864,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -222109,7 +222109,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -222264,7 +222264,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -222284,7 +222284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -222299,7 +222299,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -222444,7 +222444,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -222594,7 +222594,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -222804,7 +222804,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -222949,7 +222949,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -223089,7 +223089,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -223179,7 +223179,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -223514,7 +223514,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -223664,7 +223664,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -223829,7 +223829,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -224089,7 +224089,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -224319,7 +224319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -224559,7 +224559,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -224794,7 +224794,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -224939,7 +224939,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -225149,7 +225149,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -225319,7 +225319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -225484,7 +225484,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -225704,7 +225704,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -225859,7 +225859,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -225944,7 +225944,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -226064,7 +226064,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -226239,7 +226239,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -226604,7 +226604,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -226794,7 +226794,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -226804,7 +226804,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cursor-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -226819,7 +226819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-skill--root",
       "type": "main"
     },
@@ -226914,7 +226914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -227134,7 +227134,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -227219,7 +227219,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -227319,7 +227319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -227414,7 +227414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -227544,7 +227544,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -227564,7 +227564,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -227724,7 +227724,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -227844,7 +227844,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -227969,7 +227969,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -228124,7 +228124,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -228344,7 +228344,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -228504,7 +228504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -228739,7 +228739,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -228889,7 +228889,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -229134,7 +229134,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -229289,7 +229289,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -229309,7 +229309,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -229324,7 +229324,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -229469,7 +229469,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -229619,7 +229619,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -229829,7 +229829,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -229974,7 +229974,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -230114,7 +230114,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -230204,7 +230204,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -230539,7 +230539,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -230689,7 +230689,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -230854,7 +230854,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -231114,7 +231114,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -231344,7 +231344,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -231584,7 +231584,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -231819,7 +231819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -231964,7 +231964,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -232174,7 +232174,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -232344,7 +232344,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -232509,7 +232509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -232729,7 +232729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -232884,7 +232884,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -232969,7 +232969,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -233089,7 +233089,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -233264,7 +233264,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -233629,7 +233629,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -233819,7 +233819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -233829,7 +233829,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-factory-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -233844,7 +233844,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-skill--root",
       "type": "main"
     },
@@ -233939,7 +233939,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -234159,7 +234159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -234244,7 +234244,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -234344,7 +234344,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -234439,7 +234439,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -234569,7 +234569,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -234589,7 +234589,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -234749,7 +234749,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -234869,7 +234869,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -234994,7 +234994,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -235159,7 +235159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -235384,7 +235384,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -235544,7 +235544,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -235784,7 +235784,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -235934,7 +235934,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -236179,7 +236179,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -236334,7 +236334,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -236354,7 +236354,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -236369,7 +236369,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -236514,7 +236514,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -236674,7 +236674,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -236884,7 +236884,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -237029,7 +237029,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -237169,7 +237169,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -237259,7 +237259,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -237599,7 +237599,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -237749,7 +237749,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -237914,7 +237914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -238179,7 +238179,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -238404,7 +238404,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -238639,7 +238639,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -238879,7 +238879,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -239024,7 +239024,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -239244,7 +239244,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -239414,7 +239414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -239589,7 +239589,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -239799,7 +239799,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -239954,7 +239954,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -240039,7 +240039,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -240159,7 +240159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -240334,7 +240334,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -240699,7 +240699,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -240889,7 +240889,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -240899,7 +240899,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gbrain-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -240914,7 +240914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-skill--root",
       "type": "main"
     },
@@ -241009,7 +241009,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -241229,7 +241229,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -241314,7 +241314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -241414,7 +241414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -241509,7 +241509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -241639,7 +241639,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -241659,7 +241659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -241819,7 +241819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -241939,7 +241939,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -242064,7 +242064,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -242229,7 +242229,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -242454,7 +242454,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -242614,7 +242614,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -242854,7 +242854,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -243004,7 +243004,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -243249,7 +243249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -243404,7 +243404,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -243424,7 +243424,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -243439,7 +243439,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -243584,7 +243584,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -243744,7 +243744,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -243954,7 +243954,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -244099,7 +244099,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -244239,7 +244239,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -244329,7 +244329,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -244669,7 +244669,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -244819,7 +244819,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -244984,7 +244984,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -245249,7 +245249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -245474,7 +245474,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -245709,7 +245709,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -245949,7 +245949,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -246094,7 +246094,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -246314,7 +246314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -246484,7 +246484,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -246659,7 +246659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -246869,7 +246869,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -247024,7 +247024,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -247109,7 +247109,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -247229,7 +247229,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -247404,7 +247404,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -247769,7 +247769,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -247959,7 +247959,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -247969,7 +247969,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-hermes-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -247984,7 +247984,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-skill--root",
       "type": "main"
     },
@@ -248079,7 +248079,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -248299,7 +248299,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -248384,7 +248384,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -248484,7 +248484,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -248579,7 +248579,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -248709,7 +248709,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -248729,7 +248729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -248889,7 +248889,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -249009,7 +249009,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -249134,7 +249134,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -249289,7 +249289,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -249509,7 +249509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -249669,7 +249669,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -249904,7 +249904,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -250054,7 +250054,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -250299,7 +250299,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -250454,7 +250454,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -250474,7 +250474,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -250489,7 +250489,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -250634,7 +250634,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -250784,7 +250784,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -250994,7 +250994,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -251139,7 +251139,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -251279,7 +251279,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -251369,7 +251369,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -251704,7 +251704,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -251854,7 +251854,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -252019,7 +252019,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -252279,7 +252279,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -252509,7 +252509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -252749,7 +252749,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -252984,7 +252984,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -253129,7 +253129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -253339,7 +253339,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -253509,7 +253509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -253674,7 +253674,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -253894,7 +253894,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -254049,7 +254049,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -254134,7 +254134,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -254254,7 +254254,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -254429,7 +254429,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -254794,7 +254794,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -254984,7 +254984,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -254994,7 +254994,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-kiro-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -255009,7 +255009,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-skill--root",
       "type": "main"
     },
@@ -255104,7 +255104,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -255324,7 +255324,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -255409,7 +255409,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -255509,7 +255509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -255604,7 +255604,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -255734,7 +255734,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -255754,7 +255754,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -255914,7 +255914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -256034,7 +256034,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -256159,7 +256159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -256314,7 +256314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -256529,7 +256529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -256689,7 +256689,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -256919,7 +256919,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -257069,7 +257069,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -257314,7 +257314,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -257469,7 +257469,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -257489,7 +257489,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -257504,7 +257504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -257649,7 +257649,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -257799,7 +257799,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -258009,7 +258009,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -258154,7 +258154,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -258294,7 +258294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -258384,7 +258384,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -258714,7 +258714,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -258864,7 +258864,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -259029,7 +259029,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -259284,7 +259284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -259509,7 +259509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -259744,7 +259744,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -259974,7 +259974,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -260119,7 +260119,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -260329,7 +260329,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -260499,7 +260499,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -260664,7 +260664,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -260874,7 +260874,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -261029,7 +261029,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -261114,7 +261114,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -261234,7 +261234,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -261409,7 +261409,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -261764,7 +261764,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -261954,7 +261954,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -261964,7 +261964,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -261979,7 +261979,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-skill--root",
       "type": "main"
     },
@@ -262074,7 +262074,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -262294,7 +262294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -262379,7 +262379,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -262479,7 +262479,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -262574,7 +262574,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -262704,7 +262704,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -262724,7 +262724,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -262884,7 +262884,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -263004,7 +263004,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -263129,7 +263129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -263284,7 +263284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -263504,7 +263504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -263664,7 +263664,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -263899,7 +263899,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -264049,7 +264049,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -264294,7 +264294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -264449,7 +264449,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -264469,7 +264469,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -264484,7 +264484,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -264629,7 +264629,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -264779,7 +264779,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -264989,7 +264989,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -265134,7 +265134,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -265274,7 +265274,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -265364,7 +265364,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -265699,7 +265699,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -265849,7 +265849,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -266014,7 +266014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -266274,7 +266274,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -266504,7 +266504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -266744,7 +266744,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -266979,7 +266979,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -267124,7 +267124,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -267334,7 +267334,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -267504,7 +267504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -267669,7 +267669,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -267889,7 +267889,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -268044,7 +268044,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -268129,7 +268129,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -268249,7 +268249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -268424,7 +268424,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -268789,7 +268789,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -268979,7 +268979,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -268989,7 +268989,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-opencode-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -269004,7 +269004,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-skill--root",
       "type": "main"
     },
@@ -269099,7 +269099,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -269319,7 +269319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -269404,7 +269404,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -269504,7 +269504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -269599,7 +269599,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -269729,7 +269729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -269749,7 +269749,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-claude-skill--root",
       "type": "main"
     },
@@ -269909,7 +269909,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -270029,7 +270029,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -270154,7 +270154,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -270309,7 +270309,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -270529,7 +270529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -270689,7 +270689,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -270924,7 +270924,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -271074,7 +271074,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -271319,7 +271319,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -271474,7 +271474,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -271494,7 +271494,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -271509,7 +271509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -271654,7 +271654,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -271804,7 +271804,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -272014,7 +272014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -272159,7 +272159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -272299,7 +272299,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -272389,7 +272389,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -272724,7 +272724,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -272874,7 +272874,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -273039,7 +273039,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -273299,7 +273299,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -273529,7 +273529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -273769,7 +273769,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -274004,7 +274004,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -274149,7 +274149,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -274359,7 +274359,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -274529,7 +274529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -274694,7 +274694,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -274914,7 +274914,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -275069,7 +275069,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -275154,7 +275154,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -275274,7 +275274,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -275449,7 +275449,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -275814,7 +275814,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -276004,7 +276004,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -276014,7 +276014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-slate-skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -276029,7 +276029,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-autoplan-skill--root",
       "type": "main"
     },
@@ -276249,7 +276249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-benchmark-skill--root",
       "type": "main"
     },
@@ -276334,7 +276334,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-benchmark-models-skill--root",
       "type": "main"
     },
@@ -276434,7 +276434,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-browse-skill--root",
       "type": "main"
     },
@@ -276529,7 +276529,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-browser-skills-hackernews-frontpage-skill--root",
       "type": "main"
     },
@@ -276549,7 +276549,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-canary-skill--root",
       "type": "main"
     },
@@ -276679,7 +276679,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-careful-skill--root",
       "type": "main"
     },
@@ -276699,7 +276699,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-codex-skill--root",
       "type": "main"
     },
@@ -276879,7 +276879,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-context-restore-skill--root",
       "type": "main"
     },
@@ -276999,7 +276999,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-context-save-skill--root",
       "type": "main"
     },
@@ -277124,7 +277124,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-cso-skill--root",
       "type": "main"
     },
@@ -277279,7 +277279,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-design-consultation-skill--root",
       "type": "main"
     },
@@ -277499,7 +277499,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-design-html-skill--root",
       "type": "main"
     },
@@ -277659,7 +277659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-design-review-skill--root",
       "type": "main"
     },
@@ -277894,7 +277894,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-design-shotgun-skill--root",
       "type": "main"
     },
@@ -278044,7 +278044,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-devex-review-skill--root",
       "type": "main"
     },
@@ -278289,7 +278289,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-document-release-skill--root",
       "type": "main"
     },
@@ -278444,7 +278444,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-freeze-skill--root",
       "type": "main"
     },
@@ -278464,7 +278464,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -278479,7 +278479,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-guard-skill--root",
       "type": "main"
     },
@@ -278494,7 +278494,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-health-skill--root",
       "type": "main"
     },
@@ -278639,7 +278639,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-investigate-skill--root",
       "type": "main"
     },
@@ -278789,7 +278789,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -278999,7 +278999,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-landing-report-skill--root",
       "type": "main"
     },
@@ -279144,7 +279144,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-learn-skill--root",
       "type": "main"
     },
@@ -279284,7 +279284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-make-pdf-skill--root",
       "type": "main"
     },
@@ -279374,7 +279374,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-office-hours-skill--root",
       "type": "main"
     },
@@ -279709,7 +279709,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -279859,7 +279859,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-openclaw-ceo-review-skill--root",
       "type": "main"
     },
@@ -279899,7 +279899,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-openclaw-investigate-skill--root",
       "type": "main"
     },
@@ -279939,7 +279939,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-openclaw-office-hours-skill--root",
       "type": "main"
     },
@@ -279989,7 +279989,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-openclaw-skills-gstack-openclaw-retro-skill--root",
       "type": "main"
     },
@@ -280014,7 +280014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-pair-agent-skill--root",
       "type": "main"
     },
@@ -280179,7 +280179,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -280439,7 +280439,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-plan-design-review-skill--root",
       "type": "main"
     },
@@ -280669,7 +280669,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -280909,7 +280909,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -281144,7 +281144,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-plan-tune-skill--root",
       "type": "main"
     },
@@ -281289,7 +281289,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-qa-skill--root",
       "type": "main"
     },
@@ -281499,7 +281499,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-qa-only-skill--root",
       "type": "main"
     },
@@ -281669,7 +281669,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-retro-skill--root",
       "type": "main"
     },
@@ -281834,7 +281834,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-review-skill--root",
       "type": "main"
     },
@@ -282054,7 +282054,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-scrape-skill--root",
       "type": "main"
     },
@@ -282209,7 +282209,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -282294,7 +282294,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-setup-deploy-skill--root",
       "type": "main"
     },
@@ -282414,7 +282414,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -282589,7 +282589,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-ship-skill--root",
       "type": "main"
     },
@@ -282954,7 +282954,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-skill--root",
       "type": "main"
     },
@@ -283049,7 +283049,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-skillify-skill--root",
       "type": "main"
     },
@@ -283239,7 +283239,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-unfreeze-skill--root",
       "type": "main"
     },
@@ -283249,7 +283249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-gstack-upgrade-skill--root",
       "type": "main"
     },
@@ -283264,7 +283264,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-guard-skill--root",
       "type": "main"
     },
@@ -283279,7 +283279,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-health-skill--root",
       "type": "main"
     },
@@ -283424,7 +283424,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-implementation-patterns-skill--root",
       "type": "main"
     },
@@ -283464,7 +283464,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-input-validation-skill--root",
       "type": "main"
     },
@@ -283509,7 +283509,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-investigate-skill--root",
       "type": "main"
     },
@@ -283659,7 +283659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-land-and-deploy-skill--root",
       "type": "main"
     },
@@ -283869,7 +283869,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-landing-report-skill--root",
       "type": "main"
     },
@@ -284014,7 +284014,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-learn-skill--root",
       "type": "main"
     },
@@ -284154,7 +284154,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-make-pdf-skill--root",
       "type": "main"
     },
@@ -284244,7 +284244,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-office-hours-skill--root",
       "type": "main"
     },
@@ -284579,7 +284579,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-open-gstack-browser-skill--root",
       "type": "main"
     },
@@ -284729,7 +284729,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-pair-agent-skill--root",
       "type": "main"
     },
@@ -284894,7 +284894,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-performance-patterns-skill--root",
       "type": "main"
     },
@@ -284929,7 +284929,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-plan-ceo-review-skill--root",
       "type": "main"
     },
@@ -285189,7 +285189,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-plan-design-review-skill--root",
       "type": "main"
     },
@@ -285419,7 +285419,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-plan-devex-review-skill--root",
       "type": "main"
     },
@@ -285659,7 +285659,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-plan-eng-review-skill--root",
       "type": "main"
     },
@@ -285894,7 +285894,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-plan-tune-skill--root",
       "type": "main"
     },
@@ -286039,7 +286039,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-qa-skill--root",
       "type": "main"
     },
@@ -286249,7 +286249,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-qa-only-skill--root",
       "type": "main"
     },
@@ -286419,7 +286419,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-qa-test-methodology-skill--root",
       "type": "main"
     },
@@ -286449,7 +286449,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-react-patterns-skill--root",
       "type": "main"
     },
@@ -286469,7 +286469,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-react-regression-patterns-skill--root",
       "type": "main"
     },
@@ -286504,7 +286504,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-regression-patterns-skill--root",
       "type": "main"
     },
@@ -286539,7 +286539,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-retro-skill--root",
       "type": "main"
     },
@@ -286704,7 +286704,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-review-skill--root",
       "type": "main"
     },
@@ -286924,7 +286924,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-review-methodology-skill--root",
       "type": "main"
     },
@@ -286959,7 +286959,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-scrape-skill--root",
       "type": "main"
     },
@@ -287114,7 +287114,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-security-patterns-skill--root",
       "type": "main"
     },
@@ -287144,7 +287144,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-self-review-skill--root",
       "type": "main"
     },
@@ -287189,7 +287189,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-setup-browser-cookies-skill--root",
       "type": "main"
     },
@@ -287274,7 +287274,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-setup-deploy-skill--root",
       "type": "main"
     },
@@ -287394,7 +287394,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-setup-gbrain-skill--root",
       "type": "main"
     },
@@ -287569,7 +287569,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-ship-skill--root",
       "type": "main"
     },
@@ -287934,7 +287934,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-skillify-skill--root",
       "type": "main"
     },
@@ -288124,7 +288124,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-test-driven-development-skill--root",
       "type": "main"
     },
@@ -288159,7 +288159,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-test-patterns-skill--root",
       "type": "main"
     },
@@ -288204,7 +288204,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-testing-methodology-skill--root",
       "type": "main"
     },
@@ -288224,7 +288224,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-unfreeze-skill--root",
       "type": "main"
     },
@@ -288234,7 +288234,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "skills-windman-review-skill--root",
       "type": "main"
     },
@@ -288284,7 +288284,7 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "projects-c-users-medvi-onedrive-desktop-reactnativecourse-memory-memory--root",
       "type": "main"
     },
@@ -288304,12 +288304,12 @@
       "type": "tree"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "projects-c-users-medvi-onedrive-desktop-windman-main-memory-calendar-api-location--root",
       "type": "main"
     },
     {
-      "source": "desktop-hub",
+      "source": "memory-cluster-hub",
       "target": "projects-c-users-medvi-onedrive-desktop-windman-main-memory-memory--root",
       "type": "main"
     },
@@ -288744,7 +288744,7 @@
       "type": "cross"
     }
   ],
-  "generated": "2026-05-18T16:17:21.540Z",
+  "generated": "2026-05-18T16:32:35.838Z",
   "communities": [],
   "hyperedges": [],
   "godNodeIds": [],
