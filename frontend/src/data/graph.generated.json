@@ -7,7 +7,7 @@
       "size": 28,
       "kind": "agent-def",
       "isRoot": true,
-      "bodyMarkdown": "Root node for **memory_cluster** — scanned from `C:\\Users\\medvi\\OneDrive\\Desktop\\memory_cluster`",
+      "bodyMarkdown": "Root node for **memory_cluster** — scanned from `C:\\Users\\medvi\\.claude`",
       "filePath": "",
       "frontmatter": {},
       "neighborCount": 568
@@ -288744,7 +288744,7 @@
       "type": "cross"
     }
   ],
-  "generated": "2026-05-18T16:32:35.838Z",
+  "generated": "2026-05-19T16:17:44.574Z",
   "communities": [],
   "hyperedges": [],
   "godNodeIds": [],

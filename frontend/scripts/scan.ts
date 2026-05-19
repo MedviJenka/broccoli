@@ -1,17 +1,15 @@
-#!/usr/bin/env tsx
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { resolve, join, basename, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mergeGraphify } from './merge-graphify.ts';
 
 const __filename  = fileURLToPath(import.meta.url);
-const SCRIPTS_DIR  = resolve(__filename, '..');
-const MEMORY_DIR   = resolve(SCRIPTS_DIR, '..');
-const BACKEND_DIR  = resolve(MEMORY_DIR, '..');
-const CLAUDE_DIR   = resolve(BACKEND_DIR, '.claude');
-const USER_HOME    = process.env['USERPROFILE'] ?? process.env['HOME'] ?? '';
+const SCRIPTS_DIR   = resolve(__filename, '..');
+const FRONTEND_DIR  = resolve(SCRIPTS_DIR, '..');
+const ROOT_DIR      = resolve(FRONTEND_DIR, '..');
+const USER_HOME     = process.env['USERPROFILE'] ?? process.env['HOME'] ?? '';
 const GLOBAL_CLAUDE = resolve(USER_HOME, '.claude');
-const OUTPUT       = resolve(MEMORY_DIR, 'src/data/graph.generated.json');
+const OUTPUT        = resolve(FRONTEND_DIR, 'src/data/graph.generated.json');
 
 // ─── Types (local copies — scan.ts can't import from src/) ───────────────────
 
@@ -210,12 +208,12 @@ function build(): void {
   }
 
   // Hub — named after the main project directory
-  const hubLabel = basename(BACKEND_DIR);
+  const hubLabel = basename(ROOT_DIR);
   const hubId = uniqueId(`${slug(hubLabel)}-hub`);
   nodes.push({
     id: hubId, label: hubLabel, group: 'root', size: 28, kind: 'agent-def',
     isRoot: true,
-    bodyMarkdown: `Root node for **${hubLabel}** — scanned from \`${BACKEND_DIR}\``,
+    bodyMarkdown: `Root node for **${hubLabel}** — scanned from \`${GLOBAL_CLAUDE}\``,
     filePath: '', frontmatter: {},
   });
 
@@ -230,22 +228,10 @@ function build(): void {
   }
 
   const sources: Array<{ files: string[]; kind: SourceKind }> = [
-    { files: dedup([
-      ...findMdFiles(join(CLAUDE_DIR, 'agent-memory')),
-      ...findMdFiles(join(GLOBAL_CLAUDE, 'agent-memory')),
-    ]), kind: 'agent-memory' },
-    { files: dedup([
-      ...findMdFiles(join(CLAUDE_DIR, 'agents')),
-      ...findMdFiles(join(GLOBAL_CLAUDE, 'agents')),
-    ]), kind: 'agent-def' },
-    { files: dedup([
-      ...findMdFiles(join(CLAUDE_DIR, 'commands')),
-      ...findMdFiles(join(GLOBAL_CLAUDE, 'commands')),
-    ]), kind: 'command' },
-    { files: dedup([
-      ...findMdFiles(join(CLAUDE_DIR, 'skills'), f => basename(f) === 'SKILL.md'),
-      ...findMdFiles(join(GLOBAL_CLAUDE, 'skills'), f => basename(f) === 'SKILL.md'),
-    ]), kind: 'skill' },
+    { files: findMdFiles(join(GLOBAL_CLAUDE, 'agent-memory')), kind: 'agent-memory' },
+    { files: findMdFiles(join(GLOBAL_CLAUDE, 'agents')),       kind: 'agent-def' },
+    { files: findMdFiles(join(GLOBAL_CLAUDE, 'commands')),     kind: 'command' },
+    { files: findMdFiles(join(GLOBAL_CLAUDE, 'skills'), f => basename(f) === 'SKILL.md'), kind: 'skill' },
     { files: findMdFiles(join(GLOBAL_CLAUDE, 'projects'), f => f.replace(/\\/g,'/').includes('/memory/')), kind: 'project-memory' },
   ];
 

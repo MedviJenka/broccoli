@@ -32,10 +32,6 @@ class MainFlow(Flow[MainState]):
 
         return "YES" in str(verdict).upper()
 
-    def _route(self) -> str:
-        if self._is_ok() or self.state.iteration >= self.state.max_iterations:
-            return 'done'
-        return 'retry'
 
     @start()
     def run_agents(self) -> None:
@@ -43,7 +39,9 @@ class MainFlow(Flow[MainState]):
 
     @router(run_agents)
     def evaluate(self) -> str:
-        return self._route()
+        if self._is_ok() or self.state.iteration >= self.state.max_iterations:
+            return 'done'
+        return 'retry'
 
     @listen('retry')
     def on_retry(self) -> None:
@@ -51,7 +49,9 @@ class MainFlow(Flow[MainState]):
 
     @router(on_retry)
     def re_evaluate(self) -> str:
-        return self._route()
+        if self._is_ok() or self.state.iteration >= self.state.max_iterations:
+            return 'done'
+        return 'retry'
 
     @listen('done')
     def on_done(self) -> str:
@@ -62,4 +62,4 @@ def run_flow(prompt: str, max_iterations: int = 5) -> str:
     return MainFlow().kickoff(inputs={'prompt': prompt, 'max_iterations': max_iterations})
 
 
-run_flow('code review and fix')
+run_flow('code review scan.ts and fix')

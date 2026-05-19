@@ -1,6 +1,7 @@
 from crewai import Agent, Crew, Task
 from crewai.project import CrewBase, agent, crew, task
 from ai.agents.config import AgentInfrastructure
+from ai.tools.claude_tool import ClaudeTool
 from settings import Config
 
 
@@ -9,7 +10,7 @@ class MainAgent(AgentInfrastructure):
 
     @agent
     def agent(self) -> Agent:
-        return Agent(config=self.agents_config['agent'], llm=self.llm, verbose=Config.VERBOSE)
+        return Agent(config=self.agents_config['agent'], llm=self.llm, tools=[ClaudeTool()], verbose=Config.VERBOSE)
 
     @task
     def claude_task(self, **kwargs) -> Task:

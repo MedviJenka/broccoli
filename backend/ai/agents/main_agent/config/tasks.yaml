@@ -1,6 +1,11 @@
 claude_task:
   description: >
-    Process the following prompt and produce a complete, accurate response: {prompt}
+    Use the Claude CLI Tool to handle the following task: {prompt}
+
+    Steps:
+    1. Identify the most relevant Claude sub-agent for this task.
+    2. Call the Claude CLI Tool with the prompt and the chosen agent_name.
+    3. Return the full response from the sub-agent.
   expected_output: >
-    A thorough and well-structured response that fully addresses the prompt.
+    The complete, unmodified response returned by the Claude sub-agent.
   agent: agent
