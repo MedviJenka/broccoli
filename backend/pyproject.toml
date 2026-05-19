@@ -9,6 +9,7 @@ dependencies = [
     "pydantic>=2.0.0",
     "slowapi>=0.1.9",
     "crewai>=1.14.4",
+    "crewai[anthropic]",
     "python-dotenv>=1.2.2",
     "pydantic-settings>=2.10.1",
     "logfire>=4.6.0",
