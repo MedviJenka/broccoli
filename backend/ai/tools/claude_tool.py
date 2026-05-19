@@ -42,7 +42,7 @@ class ClaudeTool(BaseTool):
         full_prompt = f"Use the {agent_name} agent to handle this: {prompt}" if agent_name else prompt
         project_root = self._find_project_root()
         # On Windows, .cmd wrappers (npm CLI tools) need cmd.exe to execute
-        cmd = ["cmd.exe", "/c", "claude", "-p", full_prompt] if sys.platform == "win32" else ["claude", "-p", full_prompt]
+        cmd = ["cmd.exe", "/c", "claude", "-p", "--dangerously-skip-permissions", full_prompt] if sys.platform == "win32" else ["claude", "-p", full_prompt]
         result = subprocess.run(
             cmd,
             capture_output=True,
